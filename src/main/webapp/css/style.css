@@ -1,0 +1,196 @@
+/* Custom styles for Pahana Education */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.section {
+    min-height: 400px;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+.table th {
+    background-color: #f8f9fa;
+    border-bottom: 2px solid #dee2e6;
+}
+
+.btn {
+    border-radius: 6px;
+}
+
+.modal-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.bill-item-row {
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: #f8f9fa;
+}
+
+.form-label {
+    font-weight: 500;
+    color: #495057;
+}
+
+.nav-link {
+    transition: color 0.2s;
+}
+
+/* Toast Notifications Styling */
+.toast-bottom-right {
+    bottom: 20px !important;
+    right: 20px !important;
+    position: fixed !important;
+    z-index: 10000 !important;
+}
+
+.custom-toast {
+    border-radius: 8px !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+    min-width: 300px !important;
+    max-width: 400px !important;
+}
+
+.toast-success {
+    background-color: #28a745 !important;
+    color: white !important;
+}
+
+.toast-error {
+    background-color: #dc3545 !important;
+    color: white !important;
+}
+
+.toast-warning {
+    background-color: #ffc107 !important;
+    color: #212529 !important;
+}
+
+.toast-info {
+    background-color: #17a2b8 !important;
+    color: white !important;
+}
+
+/* SweetAlert2 custom styling */
+.swal2-popup {
+    border-radius: 10px !important;
+    z-index: 10001 !important;
+}
+
+.swal2-container {
+    z-index: 10001 !important;
+}
+
+/* Ensure toastr containers have proper z-index */
+#toast-container {
+    z-index: 10000 !important;
+}
+
+#toast-container > div {
+    z-index: 10000 !important;
+}
+
+/* Custom alert positioning */
+.alert {
+    z-index: 9999 !important;
+}
+
+.nav-link:hover {
+    color: #fff !important;
+}
+
+.table-responsive {
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.alert {
+    border-radius: 6px;
+}
+
+.badge {
+    font-size: 0.8em;
+}
+
+/* Loading animation */
+.loading {
+    text-align: center;
+    padding: 20px;
+}
+
+.spinner-border {
+    width: 2rem;
+    height: 2rem;
+}
+
+/* Action cards */
+.action-card {
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.action-card:hover {
+    transform: translateY(-5px);
+    border-color: #007bff;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.action-card .card-body {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.action-card .mt-auto {
+    margin-top: auto !important;
+}
+
+/* Recent activity cards */
+.card-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #e9ecef;
+    font-weight: 600;
+}
+
+.border-end {
+    border-right: 1px solid #dee2e6 !important;
+}
+
+/* Recent bills list */
+.recent-bill-item {
+    border-bottom: 1px solid #e9ecef;
+    padding: 10px 0;
+}
+
+.recent-bill-item:last-child {
+    border-bottom: none;
+}
+
+.recent-bill-item .bill-customer {
+    font-weight: 500;
+    color: #495057;
+}
+
+.recent-bill-item .bill-amount {
+    font-weight: 600;
+    color: #28a745;
+}
+
+.recent-bill-item .bill-date {
+    font-size: 0.875rem;
+    color: #6c757d;
+}
